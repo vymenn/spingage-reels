@@ -1,7 +1,23 @@
 {
-  "next_idea": 2,
-  "skip": [14, 21, 29],
-  "history": [
-    {"idea": 1, "composition": "Reel01Zaafan", "publish": "2026-12-06T21:00 Africa/Casablanca", "status": "scheduled"}
-  ]
+ "next_idea": 2,
+ "skip": [
+  14,
+  21,
+  29
+ ],
+ "history": [
+  {
+   "idea": 1,
+   "composition": "Reel01Zaafan",
+   "publish": "2026-12-06T21:00 Africa/Casablanca",
+   "status": "scheduled"
+  },
+  {
+   "idea": null,
+   "composition": "ReviewCount",
+   "publish": "2026-12-06T18:00 Africa/Casablanca",
+   "status": "scheduled",
+   "note": "one-off extra, not from the calendar"
+  }
+ ]
 }
