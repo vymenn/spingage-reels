@@ -1,0 +1,33 @@
+name: fetch-audio
+on:
+  push:
+    branches: [main]
+    paths: ["requests/audio.json"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download voice files
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          os.makedirs("audio", exist_ok=True)
+          for item in json.load(open("requests/audio.json")):
+              name, url = item["name"], item["url"]
+              assert re.fullmatch(r"[A-Za-z0-9_-]+\.mp3", name), "bad name"
+              assert url.startswith("https://elevenlabsusercontent.com/"), "bad host"
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              with urllib.request.urlopen(req, timeout=120) as r, open("audio/" + name, "wb") as f:
+                  f.write(r.read())
+              print(name, os.path.getsize("audio/" + name))
+          PY
+      - name: Commit voice files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio
+          git commit -m "Add voice files" || exit 0
+          git push
