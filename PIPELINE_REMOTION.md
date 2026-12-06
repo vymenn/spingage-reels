@@ -1,6 +1,6 @@
 # TheSpinGage reels, REMOTION track (Monday, Wednesday, Friday, Sunday): how to make and publish one
 
-This is the second, separate track. It has its own files: PIPELINE_REMOTION.md (this file), state_remotion.json, calendar_old.md. Never read or change PIPELINE.md, state_remotion.json or calendar_old.md (they belong to the Tuesday/Thursday AI-video track).
+This is the second, separate track. It has its own files: PIPELINE_REMOTION.md (this file), state_remotion.json, calendar_old.md. Never read or change PIPELINE.md, state.json or calendar.md (they belong to the Tuesday/Thursday AI-video track).
 Schedule: Monday, Wednesday, Friday, Sunday. The run starts about 19:41 and publishes at 21:00 Africa/Casablanca.
 
 Reply to Aymen in Moroccan Darija written in Arabic script.
