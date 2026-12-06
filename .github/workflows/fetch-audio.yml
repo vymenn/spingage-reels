@@ -1,4 +1,4 @@
-name: fetch-audio
+name: fetch-media
 on:
   push:
     branches: [main]
@@ -10,24 +10,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download voice files
+      - name: Download media files
         run: |
           python3 - <<'PY'
           import json, os, re, urllib.request
           os.makedirs("audio", exist_ok=True)
+          os.makedirs("media", exist_ok=True)
           for item in json.load(open("requests/audio.json")):
               name, url = item["name"], item["url"]
-              assert re.fullmatch(r"[A-Za-z0-9_-]+\.mp3", name), "bad name"
+              assert re.fullmatch(r"[A-Za-z0-9_-]+\.(mp3|png|jpg|webp|mp4)", name), "bad name"
               assert url.startswith("https://elevenlabsusercontent.com/"), "bad host"
+              folder = "audio/" if name.endswith(".mp3") else "media/"
               req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-              with urllib.request.urlopen(req, timeout=120) as r, open("audio/" + name, "wb") as f:
+              with urllib.request.urlopen(req, timeout=300) as r, open(folder + name, "wb") as f:
                   f.write(r.read())
-              print(name, os.path.getsize("audio/" + name))
+              print(name, os.path.getsize(folder + name))
           PY
-      - name: Commit voice files
+      - name: Commit media files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add audio
-          git commit -m "Add voice files" || exit 0
+          for d in audio media; do [ -n "$(ls -A $d)" ] && git add $d; done
+          git commit -m "Add media files" || exit 0
           git push

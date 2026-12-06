@@ -1,0 +1,287 @@
+{
+ "dir": "zaafan",
+ "narratorTempo": 1.11,
+ "zaafanTempo": 1.0,
+ "buttonCues": [
+  7,
+  14
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "who": "N",
+   "text": "إلا جاك الزعفان، عينيه حمرين وطالع منو الدخان، وقال ليك:"
+  },
+  {
+   "id": "l2",
+   "who": "Z",
+   "text": "البارح ما كملتيش معايا، وخليتيني عيّان،",
+   "keepPause": 0.32
+  },
+  {
+   "id": "l3",
+   "who": "Z",
+   "text": "كان صغير… وسالى قبل الأوان!",
+   "keepPause": 0.45
+  },
+  {
+   "id": "l4",
+   "who": "N",
+   "text": "شنو غادي دير دابا؟ تعتذر ليه وتقول: سمح ليا أ الزعفان، ولا تقول ليه: أول مرة توقع ليا فهاد المكان؟ جاوب البطل!"
+  },
+  {
+   "id": "l5",
+   "who": "N",
+   "text": "ما تخاف والو… غير كيهضر على كاس القهوة، أ فلان!",
+   "keepPause": 0.4
+  },
+  {
+   "id": "l6",
+   "who": "N",
+   "text": "ولكن إلا ما رضيتيهش، غدا يمشي عند فلان، وانت لا نمرة لا عنوان."
+  },
+  {
+   "id": "l7a",
+   "who": "N",
+   "text": "حط QR فالطابلة، فأي مكان،",
+   "keepPause": 0.16
+  },
+  {
+   "id": "l7b",
+   "who": "N",
+   "text": "الكليان يسكانيه بالتيليفون، فرمشة عين يا فلان،",
+   "keepPause": 0.16
+  },
+  {
+   "id": "l7c",
+   "who": "N",
+   "text": "يدوّر العجلة، فيها قهوة وديسير وألوان،",
+   "keepPause": 0.16
+  },
+  {
+   "id": "l7d",
+   "who": "N",
+   "text": "يخلّي ليك نمرتو، بالموافقة وبالأمان،",
+   "keepPause": 0.16
+  },
+  {
+   "id": "l7e",
+   "who": "N",
+   "text": "يربح كوبون، ويهبط الدخان،",
+   "keepPause": 0.16
+  },
+  {
+   "id": "l7f",
+   "who": "N",
+   "text": "وانت تشوف شكون جا وإمتى، كلشي قدامك بان،",
+   "keepPause": 0.16
+  },
+  {
+   "id": "l7g",
+   "who": "N",
+   "text": "والمرة الجاية… يرجع ليك الزعفان!",
+   "keepPause": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "N",
+   "text": "TheSpinGage، الرابط تحت، قبل ما يسبقك الجيران."
+  },
+  {
+   "id": "l9",
+   "who": "Z",
+   "text": "هاد المرة كبير ومزيان… ولكن بغيتو جوج مرات فالنهار، أ فلان!",
+   "keepPause": 0.3
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "line": "l1",
+   "lead": 0.45,
+   "tail": 0.1
+  },
+  {
+   "id": "s2",
+   "line": "l2",
+   "lead": 0.1,
+   "tail": 0.12
+  },
+  {
+   "id": "s3",
+   "line": "l3",
+   "lead": 0.06,
+   "tail": 0.32
+  },
+  {
+   "id": "s4",
+   "line": "l4",
+   "lead": 0.1,
+   "tail": 2.05
+  },
+  {
+   "id": "s5",
+   "line": "l5",
+   "lead": 0.3,
+   "tail": 0.15
+  },
+  {
+   "id": "s6",
+   "line": "l6",
+   "lead": 0.08,
+   "tail": 0.15
+  },
+  {
+   "id": "d1",
+   "line": "l7a",
+   "lead": 0.08,
+   "tail": 0.08,
+   "min": 2.0
+  },
+  {
+   "id": "d2",
+   "line": "l7b",
+   "lead": 0.06,
+   "tail": 0.08
+  },
+  {
+   "id": "d3",
+   "line": "l7c",
+   "lead": 0.06,
+   "tail": 0.15
+  },
+  {
+   "id": "d4",
+   "line": "l7d",
+   "lead": 0.06,
+   "tail": 0.12
+  },
+  {
+   "id": "d5",
+   "line": "l7e",
+   "lead": 0.06,
+   "tail": 0.12,
+   "min": 2.0
+  },
+  {
+   "id": "d6",
+   "line": "l7f",
+   "lead": 0.06,
+   "tail": 0.1
+  },
+  {
+   "id": "d7",
+   "line": "l7g",
+   "lead": 0.06,
+   "tail": 0.12
+  },
+  {
+   "id": "s8",
+   "line": "l8",
+   "lead": 0.1,
+   "tail": 0.15
+  },
+  {
+   "id": "s9",
+   "line": "l9",
+   "lead": 0.15,
+   "tail": 0.15
+  }
+ ],
+ "colors": {
+  "night": "#101a3a",
+  "violet": "#2a0f47",
+  "violetDeep": "#160728",
+  "gold": "#ffc93c",
+  "white": "#ffffff",
+  "pill": "rgba(10,8,22,0.84)"
+ },
+ "images": {
+  "p1": "p1.png",
+  "p2": "p2.png",
+  "p3": "p3.png",
+  "p4": "p4.png",
+  "p5": "p5.png",
+  "p6": "p6.png",
+  "p7": "p7.png",
+  "p8": "p8.png"
+ },
+ "music": "music_sfx.wav",
+ "words": [
+  "حط",
+  "سكاني",
+  "دوّر",
+  "سجّل",
+  "ربح",
+  "تبّع",
+  "رجع"
+ ],
+ "ui": {
+  "speaker": "الزعفان",
+  "btn1": "سمح ليا",
+  "btn2": "أول مرة توقع ليا!",
+  "brand": "TheSpinGage",
+  "cta": "الرابط تحت",
+  "shop": "Le Café",
+  "shopSub": "Café · Brunch · Snacks",
+  "stand": [
+   "SCANNEZ",
+   "JOUEZ",
+   "ET GAGNEZ !"
+  ],
+  "scanMe": "Scannez-moi",
+  "prizes": [
+   "Café offert",
+   "Dessert",
+   "-20 %",
+   "Cadeau"
+  ],
+  "spin": "Tourner la roue",
+  "formTitle": "Récupérez votre gain",
+  "name": "Nom complet",
+  "nameValue": "Nom Exemple",
+  "phone": "Téléphone",
+  "phoneValue": "+212 6 00 00 00 00",
+  "email": "Email (facultatif)",
+  "consent": "أوافق على حفظ معلوماتي",
+  "validate": "Valider",
+  "congrats": "Félicitations !",
+  "won": "Café offert",
+  "show": "Présentez ce QR code au comptoir",
+  "dash": "Tableau de bord",
+  "example": "Exemple",
+  "participants": "Participants",
+  "gains": "Gains distribués",
+  "cols": [
+   "Client",
+   "Gain",
+   "Visite"
+  ],
+  "rows": [
+   [
+    "Client A",
+    "Café offert",
+    "Aujourd'hui"
+   ],
+   [
+    "Client B",
+    "-20 %",
+    "Aujourd'hui"
+   ],
+   [
+    "Client C",
+    "Dessert",
+    "Hier"
+   ],
+   [
+    "Client D",
+    "Cadeau",
+    "Lundi"
+   ]
+  ],
+  "stats": [
+   "24",
+   "18"
+  ]
+ }
+}
