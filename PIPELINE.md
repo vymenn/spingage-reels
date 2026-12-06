@@ -11,6 +11,9 @@ Reply to Aymen in Moroccan Darija written in Arabic script.
 - Never offer a gift for a Google review. Never invent figures, clients or results. Collecting client data is "with consent".
 - Ideas listed in state.json "skip" need real data, screenshots or written consent: do not make them.
 
+## Schedule
+Two reels a week: Tuesday and Thursday. The run starts at 17:47 and publishes at 20:00 Africa/Casablanca.
+
 ## Steps
 1. Read state.json and calendar.md. Take idea number next_idea (skip those in "skip").
 2. Metricool getScheduledPosts for 8601547: if a post is already scheduled for today, or state history already has this idea, stop and report.
@@ -29,7 +32,7 @@ Reply to Aymen in Moroccan Darija written in Arabic script.
 9. Copy to videos/<Id>.mp4, commit, push. Link:
    https://raw.githubusercontent.com/vymenn/spingage-reels/<commit sha>/videos/<Id>.mp4  (check it returns 200).
 10. Metricool createScheduledPost: that link in media, instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true},
-    publicationDate today 21:00 Africa/Casablanca (if already past 20:55, 15 minutes from now), autoPublish true, draft false.
+    publicationDate today 20:00 Africa/Casablanca (if already past 19:55, 15 minutes from now), autoPublish true, draft false.
     Caption in Darija: hook with emojis, short problem/solution, CTA from the calendar (الرابط فالبيو, or كتب «عجلة» فالكومنتير),
     a question, 12-15 hashtags. Only claims the calendar supports.
 11. Update state.json (next_idea, history), commit the source, push.
@@ -39,5 +42,5 @@ Reply to Aymen in Moroccan Darija written in Arabic script.
 If any step fails, do not publish anything half-finished: report what failed.
 
 ## Test mode
-If the run starts outside 19:00-21:30 Africa/Casablanca, or the prompt says TEST: do everything, but create the Metricool post as
+If the run starts outside 17:30-20:00 Africa/Casablanca, or the prompt says TEST: do everything, but create the Metricool post as
 draft true, autoPublish false, dated 14 days ahead, caption starting with "TEST", and do not change state.json.
