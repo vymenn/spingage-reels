@@ -1,5 +1,5 @@
 {
- "next_idea": 2,
+ "next_idea": 3,
  "skip": [
   14,
   21,
@@ -18,6 +18,12 @@
    "publish": "2026-12-06T18:00 Africa/Casablanca",
    "status": "scheduled",
    "note": "one-off extra, not from the calendar"
+  },
+  {
+   "idea": 2,
+   "composition": "Reel02Rass",
+   "publish": "2026-12-07T21:00 Africa/Casablanca",
+   "status": "scheduled"
   }
  ]
 }
