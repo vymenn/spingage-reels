@@ -1,5 +1,5 @@
 {
- "next_idea": 3,
+ "next_idea": 4,
  "skip": [
   14,
   21,
@@ -23,6 +23,12 @@
    "idea": 2,
    "composition": "Reel02Rass",
    "publish": "2026-12-07T21:00 Africa/Casablanca",
+   "status": "scheduled"
+  },
+  {
+   "idea": 3,
+   "composition": "Reel03Sammawi",
+   "publish": "2026-12-09T21:00 Africa/Casablanca",
    "status": "scheduled"
   }
  ]
