@@ -1,14 +1,5 @@
 [
-{
-"name": "idea02-narrator.mp3",
-"url": "https://elevenlabsusercontent.com/database/workspace/42fde27dd7db4018b3a68e9a0f1f11b1/content_generation/WBQHVFRxCUxy1LYl26Aq/ds5Wnze0uxPleFnjLe5q/content.mp3?Expires=1796680800&KeyName=assets-cdn-key-1&Signature=-XwtkK0W9XuzJutAibLq1AQqVbA="
-},
-{
-"name": "idea02-client.mp3",
-"url": "https://elevenlabsusercontent.com/database/workspace/42fde27dd7db4018b3a68e9a0f1f11b1/content_generation/7UUEenjPY55A5Hfu8pxh/elr9EMysirHqweVAXziO/content.mp3?Expires=1796680800&KeyName=assets-cdn-key-1&Signature=TYl55B1M4vQwupLKMUOP_PeY7xg="
-},
-{
-"name": "idea02-maati.mp3",
-"url": "https://elevenlabsusercontent.com/database/workspace/42fde27dd7db4018b3a68e9a0f1f11b1/content_generation/iaK5NAkJSeKnNtwVLg8s/md0GW5OJyBXWP0jbSxVK/content.mp3?Expires=1796680800&KeyName=assets-cdn-key-1&Signature=u4Y8LICWfAiIBV4E78IweBu-p9E="
-}
+{"name":"idea03-narrator.mp3","url":"https://elevenlabsusercontent.com/database/workspace/42fde27dd7db4018b3a68e9a0f1f11b1/content_generation/dFYw80HeweI6GsFZcDds/onC0r4yJfmqcDuatwuiD/content.mp3?Expires=1796853600&KeyName=assets-cdn-key-1&Signature=Pafe1t4hUbr5mN5tBKL1DAsLPvY="},
+{"name":"idea03-sammawi.mp3","url":"https://elevenlabsusercontent.com/database/workspace/42fde27dd7db4018b3a68e9a0f1f11b1/content_generation/bxZNpbkJFtQsZ21C22gR/WHUlRC7qESp1Z7rSJ6nh/content.mp3?Expires=1796853600&KeyName=assets-cdn-key-1&Signature=52-P1OD9PNPDjth2yjb0isiGLDs="},
+{"name":"idea03-maati.mp3","url":"https://elevenlabsusercontent.com/database/workspace/42fde27dd7db4018b3a68e9a0f1f11b1/content_generation/eN0ZTKDhK8diXL2SyOWX/VqJS11mWNC4QP35Nrhcr/content.mp3?Expires=1796853600&KeyName=assets-cdn-key-1&Signature=d8EyI5e_nRypVqpaCjmgp_PGPkw="}
 ]
